@@ -59,6 +59,11 @@ services:
       - OPENAI_API_KEY=ollama-local
     volumes:
       - ./claude-code:/workspace
+      # Persist the home dir (Claude login, settings, history) across recreates
+      - claude_code_home:/home/vscode
+      # Wallety project, edited from inside the container
+      - /home/omoinjm/dev/github/experiments/wallety_findings:/home/vscode/wallety_findings
+    working_dir: /home/vscode/wallety_findings
     networks:
       - ai-net
     depends_on:
@@ -73,3 +78,4 @@ networks:
 volumes:
   ollama_data:
   openclaw_state:
+  claude_code_home:
