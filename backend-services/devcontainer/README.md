@@ -30,13 +30,15 @@ The `openclaw` container's main process is the gateway itself (`openclaw gateway
 cd backend-services/devcontainer
 ```
 
-### 2. Configure environment (optional)
+### 2. Configure environment
 
-No secrets are required for the default Ollama-only setup. If you later add a cloud provider, copy the example file and fill in the relevant keys:
+Copy the example file and set `WALLETY_PATH` to the absolute host path of your Wallety checkout (it is mounted into the `claude-code` container at `/home/vscode/wallety_findings`). Compose fails at startup with `Set WALLETY_PATH...` if it is unset.
 
 ```sh
 cp .env.example .env
 ```
+
+No secrets are required for the default Ollama-only setup. If you later add a cloud provider, fill in the relevant keys in the same file.
 
 ### 3. Build and start
 
