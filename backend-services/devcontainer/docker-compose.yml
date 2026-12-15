@@ -41,7 +41,7 @@ services:
       - openclaw_state:/home/vscode/.openclaw
       - ./openclaw/workspace:/home/vscode/workspace
     ports:
-      - "18789:18789"
+      - "127.0.0.1:18789:18789"
     networks:
       - ai-net
     depends_on:
