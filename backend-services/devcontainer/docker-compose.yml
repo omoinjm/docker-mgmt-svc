@@ -47,7 +47,7 @@ services:
     depends_on:
       - ollama
     restart: unless-stopped
-    command: ["openclaw", "gateway", "run", "--bind", "lan"]
+    command: ["openclaw", "gateway", "run", "--bind", "lan", "--allow-unconfigured"]
 
   claude-code:
     build:
