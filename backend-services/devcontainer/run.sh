@@ -58,7 +58,7 @@ case "${1:-}" in
   status-openclaw)    docker exec openclaw openclaw status ;;
   dashboard-openclaw)
     TOKEN=$(docker exec openclaw node -e \
-      "console.log(JSON.parse(require('fs').readFileSync(process.env.HOME+'/.openclaw/openclaw.json')).gateway.auth.token)")
+      "console.log(JSON.parse(require('fs').readFileSync('/home/vscode/.openclaw/openclaw.json')).gateway.auth.token)")
     echo "http://localhost:18789/#token=$TOKEN"
     ;;
   pairing-approve)
