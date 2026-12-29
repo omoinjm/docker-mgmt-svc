@@ -7,6 +7,8 @@ Reusable development image for Dev Containers and Node.js projects.
 - Node.js 22
 - pnpm 10.6.5
 - Git and GitHub CLI
+- Infisical CLI
+- Cloudflare Wrangler
 - zsh with Oh My Zsh
 - Cloud theme, Powerline fonts, autosuggestions, and syntax highlighting
 - GitHub Copilot CLI

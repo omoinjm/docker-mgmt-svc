@@ -34,4 +34,4 @@ RUN RUNZSH=no CHSH=no KEEP_ZSHRC=yes \
     && git clone --depth=1 https://github.com/zsh-users/zsh-syntax-highlighting.git "${ZSH}/custom/plugins/zsh-syntax-highlighting" \
     && sed -i 's/^ZSH_THEME=.*/ZSH_THEME="cloud"/' /home/node/.zshrc \
     && sed -i 's/^plugins=.*/plugins=(git zsh-autosuggestions zsh-syntax-highlighting)/' /home/node/.zshrc \
-    && npm install --global pnpm@10.6.5 @github/copilot
+    && npm install --global pnpm@10.6.5 @github/copilot @infisical/cli wrangler
