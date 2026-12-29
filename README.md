@@ -77,6 +77,11 @@ Each folder represents a self-contained setup — whether it’s a simple servic
 │   │                                     # (includes README maintenance instructions)
 │   └── README.md                        # Documentation index
 │
+├── dev-setup/                           # Reusable Dev Container base image
+│   ├── Dockerfile
+│   ├── .dockerignore
+│   └── README.md
+│
 └── README.md                            # Main documentation (this file)
 ```
 

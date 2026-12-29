@@ -56,7 +56,15 @@ docker-mgmt-svc/
 ├── ai-ml/                 # Category 2: AI & Machine Learning
 ├── devops-infra/          # Category 3: DevOps & Infrastructure
 └── backend-services/      # Category 4: API & Backend Services
+└── dev-setup/             # Reusable development container base image
 ```
+
+### Reusable development image (`dev-setup/`)
+
+The `dev-setup/` directory contains the reusable `omoi/dev-setup` Docker Hub image
+used by project Dev Containers. It provides Node.js 22, pnpm, zsh/Oh My Zsh,
+GitHub CLI, and GitHub Copilot CLI. Changes are published through
+`.github/workflows/publish-dev-setup.yml`.
 
 ### Detailed Category Information
 
