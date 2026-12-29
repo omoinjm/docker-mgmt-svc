@@ -6,7 +6,7 @@ on:
     branches:
       - development
     paths:
-      - dev-setup/**
+      - backend-services/dev-setup/**
       - .github/workflows/publish-dev-setup.yml
 
 env:
@@ -36,7 +36,7 @@ jobs:
 
       - uses: docker/build-push-action@v6
         with:
-          context: dev-setup
+          context: backend-services/dev-setup
           push: true
           tags: ${{ steps.metadata.outputs.tags }}
           labels: ${{ steps.metadata.outputs.labels }}
